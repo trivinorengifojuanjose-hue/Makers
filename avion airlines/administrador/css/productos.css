@@ -1,0 +1,76 @@
+
+.contenedor_columna{
+ padding: 2rem;
+}
+
+#contenedor_producto td{
+    width: 20%;
+    height: 20%;
+}
+
+.image img{
+width: 10rem;
+height: 10rem;
+box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+
+ .marquita{
+color:blue;
+width: 20%;
+height: 20%;
+}
+.precio{
+ color: brown;
+    width: 20%;
+    height: 20%;
+    }
+.buscarpro input{
+width: 30%;
+}
+
+.botones{
+display: flex;
+}
+
+.button-73 {
+  appearance: none;
+  background-color: #FFFFFF;
+  border-radius: 40em;
+  border-style: none;
+  box-shadow: #ADCFFF 0 -12px 6px inset;
+  box-sizing: border-box;
+  color: #000000;
+  cursor: pointer;
+  display: inline-block;
+  font-family: -apple-system,sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+ 
+  margin: 0;
+  outline: none;
+  padding: 1rem 1.3rem;
+  quotes: auto;
+  text-align: center;
+  text-decoration: none;
+  transition: all .15s;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.button-73:hover {
+  background-color: #FFC229;
+  box-shadow: #FF6314 0 -6px 8px inset;
+  transform: scale(1.125);
+}
+
+.button-73:active {
+  transform: scale(1.025);
+}
+
+@media (min-width: 768px) {
+  .button-73 {
+    font-size: 1.5rem;
+    padding: .50rem 1rem;
+  }
+}
